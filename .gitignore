@@ -1,0 +1,23 @@
+# Competition data (too large for GitHub, and Kaggle's rules say not to re-share it)
+data/*.csv
+data/*.zip
+
+# Generated files
+outputs/*
+!outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Kaggle API key
+kaggle.json
